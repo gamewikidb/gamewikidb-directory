@@ -24,4 +24,3 @@
 
 * **Official Website:** https://gamewikidb.com
 * **About the Project:** [About GameWikiDB](https://gamewikidb.com/about/)
-* **Contact Email:** contact@gamewikidb.com
