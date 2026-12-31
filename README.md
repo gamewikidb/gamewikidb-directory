@@ -24,4 +24,7 @@
 
 * **Official Website:** https://gamewikidb.com
 * **About the Project:** [About GameWikiDB](https://gamewikidb.com/about/)
+* **Featured Live Guide:** [Throw An Egg Into Space Codes & Progression](https://gamewikidb.com/throw-an-egg-into-space/)
+* **Engineering Blog (Hashnode):** [Eliminating Duplicate Content in Static Game Wikis](https://gamewikidb.hashnode.dev/eliminating-duplicate-content-and-thin-pages-in-large-static-game-wikis-with-strict-astro-schemas)
+* **Community Updates (Reddit):** [u/GameWikiDB Official Hub](https://www.reddit.com/user/GameWikiDB/)
 
